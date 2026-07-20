@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Progreso de estudio — Anillo de ponderación</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <header class="head">
+      <h1>Progreso de estudio</h1>
+      <p class="sub">Cada sector representa la ponderación estratégica de la prueba. Se rellena a medida que avanzas.</p>
+    </header>
+
+    <main class="panel">
+      <div class="ring-box">
+        <svg id="ring" viewBox="0 0 260 260" role="img" aria-label="Anillo de progreso por materia"></svg>
+        <div class="ring-center">
+          <span id="center-pct">0%</span>
+          <span class="center-label">avance total</span>
+        </div>
+        <div id="tooltip" class="tooltip"></div>
+      </div>
+
+      <div class="rows" id="rows"></div>
+    </main>
+
+    <footer class="foot">
+      <span>Pasa el cursor sobre el anillo para ver el detalle de cada área.</span>
+    </footer>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
